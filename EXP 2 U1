@@ -1,3 +1,5 @@
+//write a C++ program using a class to calculate the area and perimeter of a rectangle, demonstrating member functions defined both inside and outside the class.
+
 #include <iostream>
 using namespace std;
 
