@@ -1,3 +1,5 @@
+//write a C++ program using an array of objects to calculate annual sales, total bills for multiple products, and a grand total.
+
 #include <iostream>
 #include <string>
 using namespace std;
